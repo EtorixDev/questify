@@ -34,7 +34,7 @@ Modify how Quests behave, hide Quest-related UI, or disable Quest functionality 
     - Auto-complete selected reward and task combinations from the Quests page.
     - Resume interrupted auto-completions after reloads or restarts.
 
-Desktop-only Quest types are only available in official Discord desktop clients. Third-party clients such as web extensions, Vesktop, Equibop, and others cannot auto-complete Play on Desktop, PlayStation, Xbox, or Activity Quests due to Discord-side limitations.
+Desktop-only Quest types are only available in official Discord desktop clients. Third-party clients such as web extensions, Vesktop, Equibop, and others cannot auto-complete Play on Desktop or Activity Quests due to Discord-side limitations. Play on PlayStation and Play on Xbox Quests are only available on their respective platforms unless they are also Play on Desktop.
 
 ### Quest Relevancy
 
